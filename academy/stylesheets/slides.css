@@ -1,0 +1,739 @@
+
+/* HITOP Academy - Professional CCNA Classroom */
+
+body:has(.academy-course-layout) .md-sidebar--primary {
+  display: none !important;
+}
+
+body:has(.academy-course-layout) .md-main__inner {
+  max-width: 100%;
+  margin: 0;
+}
+
+body:has(.academy-course-layout) .md-content {
+  max-width: 100%;
+}
+
+body:has(.academy-course-layout) .md-content__inner {
+  margin: 0;
+  padding: 18px 22px 40px;
+  max-width: none;
+}
+
+body:has(.academy-course-layout) .md-content__inner > h1:first-child {
+  display: none;
+}
+
+.academy-course-layout {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  min-height: 780px;
+  background: #f3f6fb;
+  border: 1px solid #dce4ef;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+/* Sidebar */
+
+.academy-course-sidebar {
+  background: #102448;
+  color: white;
+  padding: 22px 15px;
+  min-width: 0;
+}
+
+.academy-sidebar-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 7px 22px;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.academy-sidebar-logo {
+  width: 40px;
+  height: 40px;
+  background: #dc2626;
+  color: white;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.academy-sidebar-heading strong {
+  display: block;
+  color: white;
+  font-size: 14px;
+}
+
+.academy-sidebar-heading small {
+  display: block;
+  color: #b8c8e0;
+  margin-top: 5px;
+  font-size: 11px;
+}
+
+.academy-sidebar-progress {
+  padding: 20px 7px;
+}
+
+.academy-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.academy-progress-label strong {
+  color: white;
+}
+
+.academy-course-progress-track {
+  height: 6px;
+  background: #344968;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.academy-course-progress-fill {
+  height: 100%;
+  width: 2.5%;
+  background: #ef4444;
+}
+
+.academy-topic-list-heading {
+  color: #93a9c8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  padding: 10px 9px;
+}
+
+.academy-topic-navigation {
+  max-height: 560px;
+  overflow-y: auto;
+}
+
+.academy-topic-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 10px;
+  margin: 3px 0;
+  border-radius: 7px;
+  text-decoration: none !important;
+  color: #dbe5f3 !important;
+  font-size: 12px;
+  line-height: 1.4;
+  border-left: 3px solid transparent;
+  box-sizing: border-box;
+}
+
+.academy-topic-item:hover {
+  background: #1b3762;
+}
+
+.academy-topic-item.active {
+  background: #263f68;
+  border-left-color: #ef4444;
+  color: white !important;
+  font-weight: 800;
+}
+
+.academy-topic-number {
+  min-width: 25px;
+  color: #a8bad4;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.academy-topic-item.active .academy-topic-number {
+  color: #fca5a5;
+}
+
+.academy-topic-item.locked {
+  opacity: .55;
+  cursor: default;
+}
+
+.academy-topic-item.locked:hover {
+  background: transparent;
+}
+
+.academy-mobile-topics {
+  display: none;
+}
+
+/* Main content */
+
+.academy-course-main {
+  min-width: 0;
+  padding: 25px;
+  background: #f3f6fb;
+}
+
+.academy-course-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+  padding: 0 2px;
+}
+
+.academy-breadcrumb {
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.academy-course-topbar h2 {
+  color: #102448;
+  font-size: 25px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.academy-course-topbar p {
+  font-size: 12px;
+  color: #64748b;
+  margin: 5px 0 0;
+}
+
+.academy-lesson-status {
+  background: #fff1f2;
+  color: #be123c;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 8px 11px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.academy-course-slide-area {
+  min-width: 0;
+}
+
+.academy-slide-deck {
+  --slide-navy: #102448;
+  --slide-blue: #1d4ed8;
+  --slide-red: #dc2626;
+
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #dbe3ef;
+  border-radius: 13px;
+  box-shadow: 0 8px 28px rgba(15,35,70,.08);
+  overflow: hidden;
+}
+
+.academy-slide {
+  display: none;
+  box-sizing: border-box;
+  min-height: 570px;
+  padding: clamp(25px, 4vw, 55px);
+  color: #172033;
+  background: white;
+}
+
+.academy-slide.is-active {
+  display: block;
+  animation: academySlideIn .22s ease;
+}
+
+@keyframes academySlideIn {
+  from { opacity: .4; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.academy-slide-kicker {
+  color: #dc2626;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1.7px;
+  margin-bottom: 24px;
+}
+
+.academy-slide h1 {
+  color: #102448;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.15;
+  font-weight: 850;
+  margin: 0 0 22px;
+}
+
+.academy-slide h2 {
+  color: #102448;
+  font-size: clamp(20px, 2.5vw, 27px);
+  margin-top: 22px;
+}
+
+.academy-slide h3 {
+  color: #1d4ed8;
+}
+
+.academy-slide p,
+.academy-slide li,
+.academy-slide td,
+.academy-slide th {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.academy-slide li {
+  margin-bottom: 7px;
+}
+
+.academy-slide table {
+  display: table;
+  width: 100%;
+}
+
+.academy-slide th {
+  background: #edf3ff;
+  color: #102448;
+}
+
+.academy-slide td,
+.academy-slide th {
+  padding: 10px;
+}
+
+.academy-slide pre {
+  background: #101c32 !important;
+  border-radius: 9px;
+  padding: 18px !important;
+  color: #e2e8f0 !important;
+}
+
+.academy-slide-note {
+  margin-top: 25px;
+  padding: 15px 18px;
+  border-left: 4px solid #dc2626;
+  background: #f1f5fb;
+  border-radius: 5px;
+  color: #102448;
+  font-weight: 650;
+}
+
+.academy-slide-cover {
+  display: none;
+  min-height: 570px;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(125deg, #0b1730, #15396c);
+  color: white;
+  padding: clamp(30px, 7vw, 80px);
+}
+
+.academy-slide-cover.is-active {
+  display: flex;
+}
+
+.academy-slide-cover h1 {
+  color: white;
+  font-size: clamp(40px, 6vw, 68px);
+}
+
+.academy-slide-cover h2 {
+  color: #bfdbfe;
+  font-weight: 500;
+}
+
+.academy-slide-cover p {
+  color: #dbeafe;
+}
+
+.academy-cover-footer {
+  margin-top: 35px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255,255,255,.25);
+  color: #bfdbfe;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.academy-device-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px;
+  background: #f1f5fb;
+  border-radius: 11px;
+  margin: 15px 0 25px;
+}
+
+.academy-device-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  background: white;
+  border-radius: 10px;
+  font-size: 34px;
+}
+
+.academy-layer-badge {
+  display: inline-block;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 800;
+  margin-top: 7px;
+}
+
+.academy-network-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px auto;
+}
+
+.academy-network-node {
+  padding: 13px 17px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #102448;
+  font-weight: 700;
+}
+
+.academy-network-main {
+  background: #e8f0ff;
+  border-color: #93b4f5;
+}
+
+.academy-network-arrow {
+  color: #dc2626;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.academy-slide-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: #fff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.academy-slide-controls button {
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 16px;
+  background: #102448;
+  color: white;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.academy-slide-controls button:hover {
+  background: #1d4ed8;
+}
+
+.academy-slide-controls button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.academy-slide-counter {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.academy-slide-progress {
+  flex: 1;
+  height: 7px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.academy-slide-progress-fill {
+  height: 100%;
+  width: 0;
+  background: #dc2626;
+  transition: width .2s;
+}
+
+.academy-slide-deck:fullscreen {
+  max-width: none;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.academy-slide-deck:fullscreen .academy-slide {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.academy-slide-deck:fullscreen .academy-slide-controls {
+  flex-shrink: 0;
+}
+
+/* Mobile */
+
+@media(max-width: 850px) {
+  .academy-course-layout {
+    display: block;
+  }
+
+  .academy-course-sidebar {
+    padding: 14px;
+  }
+
+  .academy-sidebar-heading {
+    padding-bottom: 13px;
+  }
+
+  .academy-sidebar-progress {
+    padding: 12px 7px;
+  }
+
+  .academy-mobile-topics {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #435a7b;
+    border-radius: 7px;
+    background: #1b3762;
+    color: white;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .academy-topic-navigation {
+    display: none;
+    max-height: 300px;
+    margin-top: 10px;
+  }
+
+  .academy-course-sidebar.mobile-open .academy-topic-navigation {
+    display: block;
+  }
+
+  .academy-course-main {
+    padding: 15px 10px;
+  }
+
+  .academy-course-topbar {
+    align-items: flex-start;
+  }
+
+  .academy-course-topbar h2 {
+    font-size: 21px;
+  }
+
+  .academy-slide {
+    min-height: 540px;
+    padding: 23px 18px;
+  }
+
+  .academy-slide p,
+  .academy-slide li,
+  .academy-slide td,
+  .academy-slide th {
+    font-size: 14px;
+  }
+
+  .academy-slide-controls {
+    gap: 6px;
+    padding: 10px 6px;
+  }
+
+  .academy-slide-controls button {
+    padding: 9px 8px;
+    font-size: 10px;
+  }
+
+  .academy-slide-counter {
+    font-size: 10px;
+  }
+}
+
+
+/* =====================================================
+   HITOP ACADEMY - FULL WIDTH WINDOWS SCREEN FIX
+   ===================================================== */
+
+@media (min-width: 851px) {
+
+  /* Remove MkDocs Material default centered width */
+  body:has(.academy-course-layout) .md-main {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body:has(.academy-course-layout) .md-main__inner,
+  body:has(.academy-course-layout) .md-main__inner.md-grid {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Hide default MkDocs sidebars */
+  body:has(.academy-course-layout) .md-sidebar--primary,
+  body:has(.academy-course-layout) .md-sidebar--secondary {
+    display: none !important;
+    width: 0 !important;
+    min-width: 0 !important;
+  }
+
+  /* Main content full width */
+  body:has(.academy-course-layout) .md-content {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body:has(.academy-course-layout) .md-content__inner {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 6px 8px 12px !important;
+  }
+
+  /* Academy main layout */
+  body:has(.academy-course-layout) .academy-course-layout {
+    display: grid !important;
+    grid-template-columns: 250px minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: calc(100vh - 80px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    border-radius: 10px;
+  }
+
+  /* Academy sidebar */
+  body:has(.academy-course-layout) .academy-course-sidebar {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 16px 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Academy main area */
+  body:has(.academy-course-layout) .academy-course-main {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 12px 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Course heading */
+  body:has(.academy-course-layout) .academy-course-topbar {
+    margin-bottom: 12px !important;
+  }
+
+  /* Slide area */
+  body:has(.academy-course-layout) .academy-course-slide-area {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  body:has(.academy-course-layout) .academy-slide-deck {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body:has(.academy-course-layout) .academy-slide {
+    min-height: calc(100vh - 220px) !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* =====================================================
+   MOBILE RESPONSIVE - PRESERVE EXISTING MOBILE DESIGN
+   ===================================================== */
+
+@media (max-width: 850px) {
+
+  body:has(.academy-course-layout) .md-main__inner,
+  body:has(.academy-course-layout) .md-content,
+  body:has(.academy-course-layout) .md-content__inner {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  body:has(.academy-course-layout) .md-content__inner {
+    padding: 8px !important;
+  }
+
+  body:has(.academy-course-layout) .academy-course-layout {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    display: block !important;
+  }
+}
+
+/* Keep Next and Full Screen controls visible in normal window */
+
+@media (min-width: 851px) {
+
+  body:has(.academy-course-layout) .academy-course-layout {
+    min-height: calc(100vh - 80px) !important;
+  }
+
+  body:has(.academy-course-layout) .academy-course-main {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  body:has(.academy-course-layout) .academy-course-slide-area {
+    flex: 1;
+    min-height: 0;
+  }
+
+  body:has(.academy-course-layout) .academy-slide-deck {
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 190px);
+    min-height: 430px;
+    max-height: 850px;
+  }
+
+  body:has(.academy-course-layout) .academy-slide {
+    flex: 1;
+    min-height: 0 !important;
+    overflow-y: auto;
+  }
+
+  body:has(.academy-course-layout) .academy-slide-controls {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+  }
+}

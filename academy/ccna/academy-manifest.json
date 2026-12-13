@@ -1,0 +1,36 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-01-networking-fundamentals",
+      "title": "Networking Fundamentals",
+      "topics": [
+        {
+          "id": "topic-01-network-components",
+          "title": "Network Components",
+          "slides": [
+            {
+              "title": "What is a Computer Network?",
+              "url": "_academy_slides/chapter-01-networking-fundamentals/topic-01-network-components/slide-01.html"
+            },
+            {
+              "title": "Network Components",
+              "url": "_academy_slides/chapter-01-networking-fundamentals/topic-01-network-components/slide-02.html"
+            },
+            {
+              "title": "Switch",
+              "url": "_academy_slides/chapter-01-networking-fundamentals/topic-01-network-components/slide-03.html"
+            },
+            {
+              "title": "Hub",
+              "url": "_academy_slides/chapter-01-networking-fundamentals/topic-01-network-components/slide-04.html"
+            },
+            {
+              "title": "2.4 Firewall",
+              "url": "_academy_slides/chapter-01-networking-fundamentals/topic-01-network-components/slide-05.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
