@@ -9,8 +9,13 @@ plugins:
       blog_dir: .
       post_dir: blog/posts
 
+hooks:
+  - hooks/academy.py
+
 markdown_extensions:
+  - meta
   - md_in_html
+  - pymdownx.snippets
 
 theme:
   name: material
@@ -31,4 +36,8 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+  - academy/stylesheets/academy.css
+  - academy/stylesheets/slides.css
 
+extra_javascript:
+  - academy/javascripts/academy-slides.js

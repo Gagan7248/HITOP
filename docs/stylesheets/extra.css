@@ -27,16 +27,17 @@
 .hitop-nav {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
   flex: 1;
+  min-width: 0;
 }
 
 .hitop-nav a {
   color: white;
   text-decoration: none;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 500;
-  padding: 10px 12px;
+  padding: 10px 7px;
   white-space: nowrap;
 }
 
@@ -831,4 +832,16 @@ body.mobile-menu-active {
   .md-header__inner > label[for="__search"] {
     display: flex !important;
   }
+}
+
+/* HITOP Academy Navigation */
+.hitop-nav a[href*="academy"] {
+  color: #ffffff;
+  background: #dc2626;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.hitop-nav a[href*="academy"]:hover {
+  background: #b91c1c;
 }
